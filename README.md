@@ -10,6 +10,6 @@ The Blender scene behind the lower half ("Opus 5.6") of the Doomsday comparison 
 2. Choose File > Open and pick the file. It is large, so give it a moment.
 3. It opens looking through the film camera. The space bar plays it, and F12 makes one finished picture.
 
-The file holds the 3D scenes only. It has no film footage and no film sound inside.
+The file holds the 3D scenes only. It has no film sound inside.
 
 Fan-made. Doctor Doom and Avengers: Doomsday belong to Marvel, which has no part in this project.
